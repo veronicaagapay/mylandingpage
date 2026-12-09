@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">NICA<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="hero-slides">
+
+            <div class="hero-slide active"
+                 style="background-image: url('https://shorturl.at/rzWk6')">
+            </div>
+
+            <div class="hero-slide"
+                 style="background-image: url('https://shorturl.at/XwX5V')">
+            </div>
+
+            <div class="hero-slide"
+                 style="background-image: url('https://shorturl.at/y27jj')">
+            </div>
+
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h3>Hello, I'm</h3>
+            <h1>Veronica B. Agapay</h1>
+            <h2>Future Web Developer</h2>
+
+            <p>
+                Welcome to my personal portfolio!
+                I am passionate about technology,
+                creativity, and developing modern
+                and responsive websites.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">My Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://scontent.fcgy2-1.fna.fbcdn.net/v/t39.30808-6/927545202_2288519321716219_3889092852456149644_n.jpg?stp=dst-jpg_tt6&cstp=mx711x602&ctp=s600x600&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeE1vJli6H59JRIQDOwZNo3FVa0zePlXtlNVrTN4-Ve2UyF065O1IWQ5dZYJkmbtSQsg8GQqRoFET4V7r6hcXEHq&_nc_ohc=Ke0iEm7K1aEQ7kNvwEbklQL&_nc_oc=AdppZkD30X_snXs-i1vYpeDLFsF-4a6zM8gdr4lAq6WG33_xQ5zolOsdnsB9KgCwk70&_nc_zt=23&_nc_ht=scontent.fcgy2-1.fna&_nc_gid=bdDFp3bpCX9CrK3qGUMerw&_nc_ss=7b3a8&oh=00_AQW3IzoyDDZJzDIbnGxjYmAgvYbo9fzIajzPaSEA8dd5fg&oe=6B1E8EF9" alt="Veronica Agapay">
+        </div>
+
+        <button class="hero-prev" id="heroPrev"
+                aria-label="Previous slide">&#10094;</button>
+
+        <button class="hero-next" id="heroNext"
+                aria-label="Next slide">&#10095;</button>
+
+        <div class="hero-dots">
+            <button class="hero-dot active" data-slide="0"
+                    aria-label="Slide 1"></button>
+
+            <button class="hero-dot" data-slide="1"
+                    aria-label="Slide 2"></button>
+
+            <button class="hero-dot" data-slide="2"
+                    aria-label="Slide 3"></button>
+        </div>
+
+    </section>
+
+
+<section class="section skills" id="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <p class="description">
+        Technologies and skills I am learning and developing.
+    </p>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGfxP3cvwRD9f-3RKrrV_Q00YxjWpkS0sgVs-OB4b_rCb37C0pz1-gQNI&s=10"
+                 alt="HTML5 Logo">
+            <h3>Database</h3>
+            <p>Database Management</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                 alt="CSS3 Logo">
+            <h3>CSS</h3>
+            <p>Website Styling</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                 alt="JavaScript Logo">
+            <h3>JavaScript</h3>
+            <p>Website Interactivity</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                 alt="Bootstrap Logo">
+            <h3>Responsive Design</h3>
+            <p>Mobile-Friendly Layouts</p>
+        </div>
+
+    </div>
+</section>
+
+
+    <section class="section projects" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="description">
+            Explore my sample creative projects and designs.
+        </p>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200"
+                     alt="Portfolio website design">
+
+                <div class="project-info">
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A modern personal website showcasing
+                        skills, information, and achievements.
+                    </p>
+                    <span>HTML • CSS • JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200"
+                     alt="Website development workspace">
+
+                <div class="project-info">
+                    <h3>Website Landing Page</h3>
+                    <p>
+                        A creative landing page with
+                        attractive visuals and navigation.
+                    </p>
+                    <span>HTML • CSS</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200"
+                     alt="Team technology project">
+
+                <div class="project-info">
+                    <h3>Web Design Project</h3>
+                    <p>
+                        A sample digital project focused
+                        on creativity and user experience.
+                    </p>
+                    <span>UI Design • Web Development</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="description">
+            Have a question or opportunity? Let's connect!
+        </p>
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <h3>VERONICA<span>.</span></h3>
+
+        <p>
+            © 2026 Veronica B. Agapay.
+            All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
